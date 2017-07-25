@@ -7,7 +7,7 @@ Plan is: riding train, walking, eating, walking again, riding train again. Don't
 ### How we will be doing?
 
 - You get up early morning and buy a ticket "Tages Ticket Plus" either in ticket machine near you or at the main train station. It will cost you about 19.- EUR. Find a pair, so you will be paying only 9.50 EUR.
-- Meet at Nuremberg Hbf (main train station) at **08:40** at the platform **4**, train **RE 4984**.
+- Meet at Nuremberg Hbf (main train station) at **08:15** - train leaves at **08:40** from platform **4**, train **RE 4984**.
 - Ride a train number **RE 4984** about an hour towards Lichtenfels, arriving at **09:54**
 
 Then:
